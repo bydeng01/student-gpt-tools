@@ -92,6 +92,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [AI Text Detector](https://github.com/lynote-ai/ai-text-detector)<br> [![GitHub Repo](https://img.shields.io/badge/Repo-ai--text--detector-blue)](https://github.com/lynote-ai/ai-text-detector) [![GitHub stars](https://img.shields.io/github/stars/lynote-ai/ai-text-detector.svg?style=social&label=Star)](https://github.com/lynote-ai/ai-text-detector) | Free (open-source); local only. | Explainable local AI-text risk analyzer with cautious scoring, short-text guardrails, and review-oriented output. |
 | [Grammar](https://chatgpt.com/g/g-HVeXQJWBN-grammar) | Available for free users with limited access; account required. \<GPTs\> | Fix grammar mistakes in your text. Works with all languages. |
 | [Gramfix](https://gramfix.app) | Free Mac app; limited included corrections with no key, or your own OpenAI API key. | Select text in compatible Mac apps, press a shortcut, and Gramfix replaces it with corrected grammar and spelling; Apple Silicon Macs. |
+| [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) | Free check in the browser; API and MCP use credits (free accounts get 100 a month). | Estimates how much of an English text (50+ words) reads as AI-written, with per-segment scores. A probabilistic estimate, not proof. |
 
 
 ## Learning and Studying
