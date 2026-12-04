@@ -208,6 +208,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [pandas-ai](https://github.com/sinaptik-ai/pandas-ai)<br> [![GitHub Repo](https://img.shields.io/badge/Repo-pandas_ai-blue)](https://github.com/sinaptik-ai/pandas-ai) [![GitHub stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai.svg?style=social&label=Star)](https://github.com/sinaptik-ai/pandas-ai) | Free (open-source) | Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. |
 | [ChatExcel AI](https://chatexcel.com/#/) | Both free and paid options; account required. | AI can process Excel and perform data analysis just through chatting. 仅通过聊天AI即可处理Excel和数据分析。 |
 | [ChatGPT for Excel](https://appsource.microsoft.com/en-my/product/office/WA200005271?tab=Overview) | Paid option only; account required. | AI add-in for Excel. |
+| [Knovum](https://github.com/madebyzan/knovum) | Free and open source (MIT); bring-your-own model keys optional. | Local-first desktop workspace that transcribes your recordings on the machine and answers questions with citations to the exact page, paragraph or timestamp of your own sources. |
 
 ## Coding and Debugging
 
