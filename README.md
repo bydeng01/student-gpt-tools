@@ -113,6 +113,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [ORANO](https://oranoai.com) | Both free and paid options; iOS, Android and web. | Turns saved Reels, TikToks, YouTube videos, articles and PDFs into searchable summaries, key takeaways and step-by-step plans. |
 | [YouTube Transcript: AI Summary & Chat](https://chromewebstore.google.com/detail/youtube-transcript-ai-sum/bbappnicmjmiliipjcmciaffiglmoekd) | Freemium; Chrome extension. | Shows a YouTube video as a timestamped transcript, so you can find the exact moment in a recorded lecture, get the key points, or ask the video questions. Free AI credits available. |
 | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
+| [Plainsay](https://plainsay.app) | Free and open-source (MIT); local macOS app, no account required. Optional hosted Cloud polishing (US$4/month or US$40/year, VAT included). | Native Apple silicon macOS menu bar dictation app using on-device WhisperKit and NVIDIA Parakeet TDT v3 for fast note-taking and writing, with optional BYOK, local Ollama, or Cloud polishing. |
 
 ### Targeted Learning
 
