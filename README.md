@@ -33,6 +33,7 @@ Please consider giving this list a star ⭐ if you find it useful.<br>
 5. [Creativity and Visual Thinking](#creativity-and-visual-thinking)
    - [Brainstorming](#brainstorming)
    - [Diagram](#diagram)
+   - [3D Modeling](#3d-modeling)
    - [Presentation](#presentation)
 
 6. [Institutional AI Guides and Research Resources](#institutional-ai-guides-and-research-resources)
@@ -272,6 +273,11 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [Flow Chart Genius](https://chatgpt.com/g/g-uVn4O2oB4-flow-chart-genius) | Available for free users with limited access; account required. \<GPTs\> | I create flow charts to explain connections. |
 | [流程图大师 Flowchart Master](https://chatgpt.com/g/g-yxGozSRry-liu-cheng-tu-da-shi-flowchart-master) | Available for free users with limited access; account required. \<GPTs\> | Guide users in creating flowcharts in a friendly and professional manner. |
 |[MindMap AI](https://mindmapai.app/research-to-mindmap)	| Both free and paid options; account required.	| AI-powered mind mapping tool that helps students and researchers organize ideas, structure information, and turn documents into visual mind maps. |
+
+### 3D Modeling
+| Name | Cost | Description |
+| --- | --- | --- |
+| [Tripo Studio](https://studio.tripo3d.ai/) | Free and paid plans. | Generate a 3D model from a text description, photo, or sketch for a design prototype or game asset. |
 
 ### Presentation
 | Name | Cost| Description |
