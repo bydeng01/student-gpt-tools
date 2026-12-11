@@ -285,6 +285,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | Name | Cost| Description |
 | --- | --- | --- |
 | [Canva Presentations](https://www.canva.com/sem/presentations/) | Both free and paid options; account required. | Design, present, inspire with Canva Presentations |
+| [GPTBot.uz](https://gptbot.uz/en/) | Free: 1 presentation a day, up to 6 slides; paid plan up to 12 slides. | Turns a topic into a PowerPoint (.pptx) presentation in Russian or Uzbek, for school and university work. |
 | [iArt](https://www.iart.ai/) | Free to start; account required. | Create motion graphics from a text prompt, refine them through conversational edits, and export videos for explainers, kinetic typography and logo animation. |
 | [Presentations.AI](https://www.presentations.ai/) | Free trials (5 free presentations, 40 free slides, $80 free credits); account required. | The World's Best AI Presentation Maker. ChatGPT for Presentations - Generate stunning slides in minutes |
 
