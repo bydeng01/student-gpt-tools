@@ -33,6 +33,7 @@ Please consider giving this list a star ⭐ if you find it useful.<br>
 5. [Creativity and Visual Thinking](#creativity-and-visual-thinking)
    - [Brainstorming](#brainstorming)
    - [Diagram](#diagram)
+   - [3D Modeling](#3d-modeling)
    - [Presentation](#presentation)
 
 6. [Institutional AI Guides and Research Resources](#institutional-ai-guides-and-research-resources)
@@ -54,7 +55,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 
 [Insert Prompt Here]
 ```
-
+- [Prompt Generator](https://trypromptgenerator.com)
 
 ### Writing
 | Name | Cost | Description |
@@ -91,6 +92,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [humanize-chinese](https://github.com/voidborne-d/humanize-chinese)<br> [![GitHub Repo](https://img.shields.io/badge/Repo-humanize--chinese-blue)](https://github.com/voidborne-d/humanize-chinese) [![GitHub stars](https://img.shields.io/github/stars/voidborne-d/humanize-chinese.svg?style=social&label=Star)](https://github.com/voidborne-d/humanize-chinese) | Free (open-source); local only. | Chinese AI-text detection and rewriting toolkit with 0-100 scoring, style transforms, and academic AIGC-reduction workflows. |
 | [AI Text Detector](https://github.com/lynote-ai/ai-text-detector)<br> [![GitHub Repo](https://img.shields.io/badge/Repo-ai--text--detector-blue)](https://github.com/lynote-ai/ai-text-detector) [![GitHub stars](https://img.shields.io/github/stars/lynote-ai/ai-text-detector.svg?style=social&label=Star)](https://github.com/lynote-ai/ai-text-detector) | Free (open-source); local only. | Explainable local AI-text risk analyzer with cautious scoring, short-text guardrails, and review-oriented output. |
 | [Grammar](https://chatgpt.com/g/g-HVeXQJWBN-grammar) | Available for free users with limited access; account required. \<GPTs\> | Fix grammar mistakes in your text. Works with all languages. |
+| [Gramfix](https://gramfix.app) | Free Mac app; limited included corrections with no key, or your own OpenAI API key. | Select text in compatible Mac apps, press a shortcut, and Gramfix replaces it with corrected grammar and spelling; Apple Silicon Macs. |
 | [Citation Format Checker](https://citationformatchecker.com/) | Both free and paid options; 5 free checks, no account required. | Checks a reference list against APA 7, MLA 9 or Chicago rules and shows a corrected version of each citation that breaks a rule. |
 
 
@@ -101,14 +103,20 @@ Please help me revise and modify the following prompt for better clarity and pre
 | --- | --- | ---|
 | [Google Skills](https://www.skills.google/) | Both free and paid options; Google account required. | Build AI skills for tomorrow, today. Whether you’re just getting started or looking to deepen your knowledge, future proof your skills on Google’s new learning platform built for you. |
 | [Learn About](https://learning.google.com/experiments/learn-about/signup) | Currently free; account required. | Grasp new topics and deepen your understanding with a conversational learning companion that adapts to your unique curiosity and learning goals, from [Google Learning](https://learning.google/). |
+|[Tutor Me](https://chatgpt.com/g/g-hRCqiqVlM-tutor-me)| Available for free users with limited access; account required. \<GPTs\> | Your personal AI tutor by [Khan Academy](https://www.khanacademy.org/)! I'm Khanmigo Lite - here to help you with math, science, and humanities questions. I won’t do your work for you, but I will help you learn how to solve them on your own.|
+| [soclever](https://soclever.io) | One free lesson, podcast, comic or quiz; then paid plans. Account required; web. | Type a topic and get a short course: five-minute lessons, practice questions after each one, a comic and podcast version of every lesson, and a final exam. Works in English and Hebrew. |
 | [StudyArena](https://studyarena.com) | Free three-model comparisons; paid model choice and six-model comparisons. | Compare three anonymous answers to a study question, vote for the most useful explanation, then reveal the models. |
 |[StudyX](https://studyx.ai/)| Both free and paid options; guest access allowed. | Get quick, reliable solutions across subjects.|
 | [SummarizAI](https://summarizai.ink) | Free plan for students; paid plans available; Chrome extension. | Chrome extension that adds an AI summary, chapters, chat, and Study flashcards on the YouTube watch page, so you can review recorded lectures faster. |
-|[Tutor Me](https://chatgpt.com/g/g-hRCqiqVlM-tutor-me)| Available for free users with limited access; account required. \<GPTs\> | Your personal AI tutor by [Khan Academy](https://www.khanacademy.org/)! I'm Khanmigo Lite - here to help you with math, science, and humanities questions. I won’t do your work for you, but I will help you learn how to solve them on your own.|
+| [Transcribe Video: To The Text](https://apps.apple.com/us/app/transcribe-video-to-the-text/id6757491608) | Free ≈5 min total + 5 MB file cap; Pro IAP; iOS. | iOS app that transcribes video files, YouTube/Vimeo links, and live voice with speaker split, Summarize, and TXT/DOCX export. Site: https://video2text.ttt.so |
 |[Universal Primer](https://chatgpt.com/g/g-GbLbctpPz-universal-primer) | Available for free users with limited access; account required. \<GPTs\> | The fastest way to learn anything hard.|
 | [Wenlan](https://wenlan.app/learn/build-course-wiki-from-lecture-notes) | Free and open-source; local desktop app. | Turn supported lecture notes, Markdown, text, and text-extractable PDFs into a maintained course wiki with source citations, concept links, revision state, and human review. |
 | [Yap Audio to Text](https://yapapp.cc/audio-to-text) | Free; no account required. | Transcribes lecture recordings, interviews and other audio or video files to text with SRT and VTT subtitles in the browser, with no upload. |
 | [ORANO](https://oranoai.com) | Both free and paid options; iOS, Android and web. | Turns saved Reels, TikToks, YouTube videos, articles and PDFs into searchable summaries, key takeaways and step-by-step plans. |
+| [YouTube Transcript: AI Summary & Chat](https://chromewebstore.google.com/detail/youtube-transcript-ai-sum/bbappnicmjmiliipjcmciaffiglmoekd) | Freemium; Chrome extension. | Shows a YouTube video as a timestamped transcript, so you can find the exact moment in a recorded lecture, get the key points, or ask the video questions. Free AI credits available. |
+| [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
+| [Glasp](https://glasp.co/) | Free and paid plans. [Verified university students](https://glasp.co/students) get higher AI limits for free. | Highlight passages in web pages, PDFs, and YouTube transcripts. Export your highlights to Markdown, Notion, Obsidian, or Roam. |
+| [Gistr](https://gistr.so) | Free and paid plans. | Turn lecture videos, articles, and PDFs into flashcards and quizzes. Ask questions about your sources and follow the answers back to a page or timestamp. |
 
 ### Targeted Learning
 
@@ -159,6 +167,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [MedPeer](https://product.medpeer.cn/product/index/product) | Free trial; account required. | Comprehensive access to tools and databases for academic writing, scientific plotting, machine translation, scientific communication, and scientific literature, making research easier. 一站式访问论文写作、科研绘图、机器翻译、科学对话、科技文献等工具和数据库，让科研变得更简单。|
 | [inquisite](https://www.inquisite.ai/) | Both free and paid options; account required. | Accelerate research, win more grant funding, secure IP and navigate regulatory compliance with Inquisite's agentic AI Assistants built for deep tech and applied sciences organizations. |
 | [Amplify by ResearchBunny](https://www.researchamplify.com/) | Paid per paper, no subscription; account required. | Turns a published paper's PDF into a video abstract, a vertical short, an audio brief in English plus 21 more languages, and a one-page infographic. A person reviews every format, and nothing is published until the researcher approves. |
+| [AutoResearch](https://autoresearch.me/en/) | Private beta: apply on the site (name, work email, research direction); after admin approval, accounts get 5,000 limited starter credits. Free during beta, not unlimited; account required. | End-to-end research, from an idea to a complete paper: from a research direction, it connects literature exploration, testable ideas, model implementation, GPU experiments and manuscript drafting into an evidence-backed paper draft. No publication guarantee. |
 
 ### Literature Review and Reading
 | Name | Cost| Description |
@@ -188,6 +197,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [PDF Reader](https://chatgpt.com/g/g-QSh6KHL3S-pdf-reader) | Available for free users with limited access; account required. \<GPTs\> | In-depth interaction with PDF content. |
 | [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero) <br> [![GitHub Repo](https://img.shields.io/badge/Repo-papersgpt-blue)](https://github.com/papersgpt/papersgpt-for-zotero) [![GitHub stars](https://img.shields.io/github/stars/papersgpt/papersgpt-for-zotero.svg?style=social&label=Star)](https://github.com/papersgpt/papersgpt-for-zotero) | Free (open-source) | Zotero chat PDF with DeepSeek, GPT, ChatGPT, Claude, Gemini. |
 | [Onhand](https://useonhand.com/) <br> [![GitHub Repo](https://img.shields.io/badge/Repo-Onhand-blue)](https://github.com/Phineas1500/Onhand) [![GitHub stars](https://img.shields.io/github/stars/Phineas1500/Onhand.svg?style=social&label=Star)](https://github.com/Phineas1500/Onhand) | Free (open source); no account required for the free tier, or use your own ChatGPT plan or API key. | Chrome extension that answers questions about the webpage or PDF you're reading and highlights the passages it used. |
+| [Google Scholar API](https://apify.com/johnvc/google-scholar-api) | Paid per result; Apify account required. | Searches Google Scholar and returns papers, authors, citation counts and PDF links as JSON or CSV for literature reviews. |
 
 ### Data Analysis
 | Name | Cost | Description |
@@ -267,10 +277,16 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [流程图大师 Flowchart Master](https://chatgpt.com/g/g-yxGozSRry-liu-cheng-tu-da-shi-flowchart-master) | Available for free users with limited access; account required. \<GPTs\> | Guide users in creating flowcharts in a friendly and professional manner. |
 |[MindMap AI](https://mindmapai.app/research-to-mindmap)	| Both free and paid options; account required.	| AI-powered mind mapping tool that helps students and researchers organize ideas, structure information, and turn documents into visual mind maps. |
 
+### 3D Modeling
+| Name | Cost | Description |
+| --- | --- | --- |
+| [Tripo Studio](https://studio.tripo3d.ai/) | Free and paid plans. | Generate a 3D model from a text description, photo, or sketch for a design prototype or game asset. |
+
 ### Presentation
 | Name | Cost| Description |
 | --- | --- | --- |
 | [Canva Presentations](https://www.canva.com/sem/presentations/) | Both free and paid options; account required. | Design, present, inspire with Canva Presentations |
+| [iArt](https://www.iart.ai/) | Free to start; account required. | Create motion graphics from a text prompt, refine them through conversational edits, and export videos for explainers, kinetic typography and logo animation. |
 | [Presentations.AI](https://www.presentations.ai/) | Free trials (5 free presentations, 40 free slides, $80 free credits); account required. | The World's Best AI Presentation Maker. ChatGPT for Presentations - Generate stunning slides in minutes |
 
 ## Institutional AI Guides and Research Resources
