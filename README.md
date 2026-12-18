@@ -167,6 +167,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [inquisite](https://www.inquisite.ai/) | Both free and paid options; account required. | Accelerate research, win more grant funding, secure IP and navigate regulatory compliance with Inquisite's agentic AI Assistants built for deep tech and applied sciences organizations. |
 | [Amplify by ResearchBunny](https://www.researchamplify.com/) | Paid per paper, no subscription; account required. | Turns a published paper's PDF into a video abstract, a vertical short, an audio brief in English plus 21 more languages, and a one-page infographic. A person reviews every format, and nothing is published until the researcher approves. |
 | [AutoResearch](https://autoresearch.me/en/) | Private beta: apply on the site (name, work email, research direction); after admin approval, accounts get 5,000 limited starter credits. Free during beta, not unlimited; account required. | End-to-end research, from an idea to a complete paper: from a research direction, it connects literature exploration, testable ideas, model implementation, GPU experiments and manuscript drafting into an evidence-backed paper draft. No publication guarantee. |
+| [Desearch](https://www.desearch.ai/?utm_source=student-gpt-tools&utm_medium=referral) | Paid, pay as you go; account and API key required. | API and MCP server that give AI research agents Search, Web Search, Extract, Company Search, and People Search tools. |
 
 ### Literature Review and Reading
 | Name | Cost| Description |
