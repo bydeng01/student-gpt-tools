@@ -290,6 +290,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | --- | --- | --- |
 | [Canva Presentations](https://www.canva.com/sem/presentations/) | Both free and paid options; account required. | Design, present, inspire with Canva Presentations |
 | [iArt](https://www.iart.ai/) | Free to start; account required. | Create motion graphics from a text prompt, refine them through conversational edits, and export videos for explainers, kinetic typography and logo animation. |
+| [Pagora](https://trypagora.com/) | Free trial (4,000 one-time welcome credits, no card required) and paid plans from $20/month; account required. | Turn reports, summary spreadsheets (.xlsx/.csv/.tsv), notes, and rough drafts into source-faithful slide decks. Present online on pagora.page or export native editable PowerPoint (.pptx) files. |
 | [Presentations.AI](https://www.presentations.ai/) | Free trials (5 free presentations, 40 free slides, $80 free credits); account required. | The World's Best AI Presentation Maker. ChatGPT for Presentations - Generate stunning slides in minutes |
 | [SpokesX](https://www.spokesx.com/) | Free browser script-timing, storyboard & SRT/VTT tools (`/tools`, no account); paid AI video studio from $49/month ($35/month billed yearly; account required). | Browser tools for timing presentation narration, planning video storyboards, and checking WebVTT/SRT subtitle readability, plus an AI spokesperson and prompt video studio for recorded explainers. |
 
