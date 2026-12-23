@@ -118,6 +118,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
 | [Glasp](https://glasp.co/) | Free and paid plans. [Verified university students](https://glasp.co/students) get higher AI limits for free. | Highlight passages in web pages, PDFs, and YouTube transcripts. Export your highlights to Markdown, Notion, Obsidian, or Roam. |
 | [Gistr](https://gistr.so) | Free and paid plans. | Turn lecture videos, articles, and PDFs into flashcards and quizzes. Ask questions about your sources and follow the answers back to a page or timestamp. |
+| [BlueBlox AI Sidebar](https://blueblox.global) | Free; no account required; Chrome, Edge, and Firefox extension. | Side-by-side Gemini 4 Helium and DeepSeek V4.1 Flash browser sidebar (1.18 MB, Alt+S) for webpage summaries, clickable YouTube [MM:SS] lecture timestamps, 5 MB PDF/Word/Excel Q&A, live chart reading, and 58-language in-place translation with 1-click Show original. |
 
 ### Targeted Learning
 
