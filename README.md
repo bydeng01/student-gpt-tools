@@ -118,7 +118,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
 | [Glasp](https://glasp.co/) | Free and paid plans. [Verified university students](https://glasp.co/students) get higher AI limits for free. | Highlight passages in web pages, PDFs, and YouTube transcripts. Export your highlights to Markdown, Notion, Obsidian, or Roam. |
 | [Gistr](https://gistr.so) | Free and paid plans. | Turn lecture videos, articles, and PDFs into flashcards and quizzes. Ask questions about your sources and follow the answers back to a page or timestamp. |
-| [sketch](https://srvstav.github.io/sketch/) | Free and open-source; no account or AI key. | Copies the sentences from your notes or PDF onto study cards word for word, then hides the key terms so you can practise recalling them. No AI is used unless you turn on the optional drawing mode. Can't read scans or handwriting. |
+| [sketch](https://srvstav.github.io/sketch/) | Free and open-source; no account. | Study cards that are ready when you open it: definitions in seven subjects, copied word for word from OpenStax textbooks and linked to the source. Paste your own notes or a PDF to make cards from your own sentences. Can't read scans or handwriting. |
 
 ### Targeted Learning
 
