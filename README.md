@@ -118,6 +118,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
 | [Glasp](https://glasp.co/) | Free and paid plans. [Verified university students](https://glasp.co/students) get higher AI limits for free. | Highlight passages in web pages, PDFs, and YouTube transcripts. Export your highlights to Markdown, Notion, Obsidian, or Roam. |
 | [Gistr](https://gistr.so) | Free and paid plans. | Turn lecture videos, articles, and PDFs into flashcards and quizzes. Ask questions about your sources and follow the answers back to a page or timestamp. |
+| [WowStudents](https://wowstudents.com/) | Completely free; no account required; web. | Free browser study platform offering 100 free university GPA, AP, IB, and final-grade calculators alongside FSRS-5 spaced repetition flashcards, PDF-to-cards conversion, interactive diagram quizzes, and OpenStax study guides. |
 
 ### Targeted Learning
 
