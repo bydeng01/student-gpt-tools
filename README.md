@@ -80,6 +80,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [AI eBook Pro](https://aiebookpro.com/) | Both free and paid options; account required. | Turns a one-sentence idea into a full eBook draft with chapters and a cover, exported as PDF, EPUB or DOCX. |
 | [ImagineYourBook](https://www.imagineyourbook.com/) | 7-day free trial (card required to download), then paid plans; account required. | Plans and drafts full-length books chapter by chapter, rewrites existing drafts in the author's voice, keeps series continuity with a story bible, and exports EPUB, Word or Markdown. |
 | [Ritemark](https://ritemark.app/) | Free (open-source, MIT); no account required for the app, the AI agents use your own Claude or ChatGPT account. | Turns a folder on your computer into a workspace where ChatGPT or Claude work with you. Your notes and drafts stay plain Markdown files, and Claude Code, Codex or OpenCode edit them directly. Mac and Windows. |
+| [ChatGPT Equations to Word](https://getramenai.com/chatgpt-equations-to-word/) | Free; no account required. | Paste an answer with LaTeX formulas and copy each one into Word as an equation you can edit, or download the whole answer as a Word file. |
 
 ### Editing
 | Name | Cost | Description |
@@ -118,6 +119,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
 | [Glasp](https://glasp.co/) | Free and paid plans. [Verified university students](https://glasp.co/students) get higher AI limits for free. | Highlight passages in web pages, PDFs, and YouTube transcripts. Export your highlights to Markdown, Notion, Obsidian, or Roam. |
 | [Gistr](https://gistr.so) | Free and paid plans. | Turn lecture videos, articles, and PDFs into flashcards and quizzes. Ask questions about your sources and follow the answers back to a page or timestamp. |
+| [ChatGPT to Anki](https://getramenai.com/chatgpt-to-anki/) | Free; no account required. | Paste the flash cards, word list or quiz that ChatGPT, Claude or Gemini wrote, check the cards in the browser, then download a file for Anki or copy them for Quizlet. |
 
 ### Targeted Learning
 
