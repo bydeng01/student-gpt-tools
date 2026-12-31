@@ -118,7 +118,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Paid per video; Apify account required. | Pulls timestamped transcripts and subtitles for YouTube lectures, videos and Shorts as JSON or CSV, so a semester of recorded lectures can be searched or loaded into a study tool. |
 | [Glasp](https://glasp.co/) | Free and paid plans. [Verified university students](https://glasp.co/students) get higher AI limits for free. | Highlight passages in web pages, PDFs, and YouTube transcripts. Export your highlights to Markdown, Notion, Obsidian, or Roam. |
 | [Gistr](https://gistr.so) | Free and paid plans. | Turn lecture videos, articles, and PDFs into flashcards and quizzes. Ask questions about your sources and follow the answers back to a page or timestamp. |
-| [Dicta](https://actnow.dev/dicta) | Paid: 15-day trial, then $5.99 once for 2 Macs; Mac app (Apple silicon, macOS 15+). | Records lectures and meetings on a Mac, or takes audio and video files, and turns them into transcripts with speaker labels and summaries using models that run on the Mac. The free [Dicta Recorder](https://apps.apple.com/app/id6833270634) for iPhone sends recordings to it. |
+| [Dicta](https://actnow.dev/dicta) | Paid: 15-day trial, then $8.99 once for 2 Macs; Mac app (Apple silicon, macOS 15+). | Records lectures and meetings on a Mac, or takes audio and video files, and turns them into transcripts with speaker labels and summaries using models that run on the Mac. The free [Dicta Recorder](https://apps.apple.com/app/id6833270634) for iPhone sends recordings to it. |
 
 ### Targeted Learning
 
