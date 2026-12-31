@@ -2,38 +2,25 @@
 <tr>
 <td width="50%" valign="top">
 
-<p><img src="assets/label-call-for-tools.svg" alt="Call for Tools"></p>
+<img src="assets/label-call-for-tools.svg" alt="Call for Tools" align="absmiddle">**AI Research Audit**
 
-### AI Research Audit
-
-We are looking for AI tools that check whether the numbers in a paper match its code repository.
-
-征集 AI 审计工具：检查论文数值与代码仓库是否一致。
-
-ऐसे AI टूल सुझाएँ जो जाँचें कि पेपर के आँकड़े उसकी code repository से मेल खाते हैं या नहीं।
+We are looking for AI tools that check whether the numbers in a paper match its code repository. Other student tools are welcome too.
 
 <a href="https://github.com/bydeng01/student-gpt-tools/edit/main/README.md"><img src="assets/button-pull-request.svg" alt="Open a pull request"></a>
-<a href="https://github.com/bydeng01/student-gpt-tools/issues/new"><img src="assets/button-issue.svg" alt="Suggest in an issue"></a>
-
-<sup>Include name, link, cost and a short description.<br>Other student tools are welcome too.</sup>
+<a href="https://github.com/bydeng01/student-gpt-tools/issues/new?title=Tool%20suggestion%3A%20&amp;body=Name%3A%20%0ALink%3A%20%0ACost%3A%20%0ADescription%3A%20"><img src="assets/button-issue.svg" alt="Suggest in an issue"></a>
 
 </td>
 <td width="50%" valign="top">
 
-<p><img src="assets/label-latest-additions.svg" alt="News: Latest Additions"></p>
+<p><img src="assets/label-latest-additions.svg" alt="News: Latest Additions" align="absmiddle"></p>
 
 <!-- Keep the three most recently merged tools, newest first. -->
 
-**[OniScholar](https://onischolar.com/desktop)**<br>
-<sup>[Literature Review and Reading](#literature-review-and-reading) · 2026-12-31</sup>
+**[OniScholar](https://onischolar.com/desktop)** <sub>Literature Review and Reading · Dec 31</sub><br>
+**[GPTBot.uz](https://gptbot.uz/en/)** <sub>Presentation · Dec 31</sub><br>
+**[npmscan](https://npmscan.com/)** <sub>Coding and Debugging · Dec 31</sub>
 
-**[GPTBot.uz](https://gptbot.uz/en/)**<br>
-<sup>[Presentation](#presentation) · 2026-12-31</sup>
-
-**[npmscan](https://npmscan.com/)**<br>
-<sup>[Coding and Debugging](#coding-and-debugging) · 2026-12-31</sup>
-
-<sup>[See all updates →](https://github.com/bydeng01/student-gpt-tools/commits/main/)</sup>
+<sub>[See all updates →](https://github.com/bydeng01/student-gpt-tools/commits/main/)</sub>
 
 </td>
 </tr>
