@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="34" viewBox="0 0 152 34" role="img" aria-label="Suggest in an issue">
+  <title>Suggest in an issue</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#334155"/></linearGradient></defs>
+  <rect width="152" height="34" rx="8" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="151" height="33" rx="7.5" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <text x="15" y="21.7" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" textLength="122">Suggest in an issue</text>
+</svg>
