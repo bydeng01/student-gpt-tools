@@ -131,6 +131,7 @@ Please help me revise and modify the following prompt for better clarity and pre
 | [SpeakPal](https://www.speakpal.ai/) | Free daily practice with an account. [Paid plans](https://www.speakpal.ai/pricing/en) include unlimited practice. | Lets you practice conversations with an AI tutor and get feedback on pronunciation and grammar. |
 | [HelloTalk](https://www.hellotalk.com/) | Free language exchange. [VIP](https://www.hellotalk.com/en/blog/is-hellotalk-free) removes daily limits on translations and AI corrections. | Connects learners with native speakers for text, voice and video conversations. |
 | [JLPT Read](https://jlptread.com) | Guests can browse stories. Free accounts get 5 stories a day. [Pro](https://jlptread.com/prices) on the web and Android costs USD 2.99/month, 29.99/year or 89.99 for lifetime access. | Offers graded Japanese reading from JLPT N5 to N1, with furigana, audio, translations and vocabulary review on the web, iOS and Android. |
+| [VideoTranslator.org](https://videotranslator.org) | Free browser [subtitle translator](https://videotranslator.org/tools/srt-translator) (up to 50 cues without sign-in, 500 with a free account). New accounts get 100 free credits and a 2-minute preview per video; [pay-as-you-go packs](https://videotranslator.org/plans) start at USD 2 (1,200 non-expiring credits). | Translates foreign-language lectures and course videos (up to 2 hours) into bilingual SRT/VTT/ASS subtitles, burned-in MP4s, or AI voice dubbing across 31 languages. |
 
 ## Research Assistance
 
