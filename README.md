@@ -1,27 +1,20 @@
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<img src="assets/label-call-for-tools.svg" alt="Call for Tools" align="absmiddle">**AI Research Audit**
-
-We are looking for AI tools that check whether the numbers in a paper match its code repository. Other student tools are welcome too.
-
+<td width="50%"><a href="https://github.com/bydeng01/student-gpt-tools/issues/new?title=Tool%20suggestion%3A%20&amp;body=Name%3A%20%0ALink%3A%20%0ACost%3A%20%0ADescription%3A%20"><img src="assets/bar-call-for-tools.svg" alt="Call for Tools" width="100%" height="32" align="top"></a></td>
+<td width="50%"><a href="https://github.com/bydeng01/student-gpt-tools/commits/main/"><img src="assets/bar-latest-additions.svg" alt="News: Latest Additions" width="100%" height="32" align="top"></a></td>
+</tr>
+<tr>
+<td valign="top">
+<p><b>AI Research Audit:</b> tools that check whether the numbers in a paper match its code repository. Other student tools are welcome too.</p>
 <a href="https://github.com/bydeng01/student-gpt-tools/edit/main/README.md"><img src="assets/button-pull-request.svg" alt="Open a pull request"></a>
 <a href="https://github.com/bydeng01/student-gpt-tools/issues/new?title=Tool%20suggestion%3A%20&amp;body=Name%3A%20%0ALink%3A%20%0ACost%3A%20%0ADescription%3A%20"><img src="assets/button-issue.svg" alt="Suggest in an issue"></a>
-
 </td>
-<td width="50%" valign="top">
-
-<p><img src="assets/label-latest-additions.svg" alt="News: Latest Additions" align="absmiddle"></p>
-
+<td valign="top">
 <!-- Keep the three most recently merged tools, newest first. -->
-
-**[OniScholar](https://onischolar.com/desktop)** <sub>Literature Review and Reading · Dec 31</sub><br>
-**[GPTBot.uz](https://gptbot.uz/en/)** <sub>Presentation · Dec 31</sub><br>
-**[npmscan](https://npmscan.com/)** <sub>Coding and Debugging · Dec 31</sub>
-
-<sub>[See all updates →](https://github.com/bydeng01/student-gpt-tools/commits/main/)</sub>
-
+<p><b><a href="https://onischolar.com/desktop">OniScholar</a></b> <sub>Literature Review and Reading · Dec 31</sub><br>
+<b><a href="https://gptbot.uz/en/">GPTBot.uz</a></b> <sub>Presentation · Dec 31</sub><br>
+<b><a href="https://npmscan.com/">npmscan</a></b> <sub>Coding and Debugging · Dec 31</sub></p>
+<sub><a href="https://github.com/bydeng01/student-gpt-tools/commits/main/">See all updates →</a></sub>
 </td>
 </tr>
 </table>
